@@ -562,15 +562,18 @@
     "222641864551",
     "222640052866",
     "222637442102",
-    "222635731130"
+    "222635731130",
+    "222634163673",
+    "222633413191",
+    "222632389761"
   ],
-  "lastRunAt": "2026-12-04T10:38:50.474Z",
+  "lastRunAt": "2026-12-05T02:53:50.556Z",
   "lastResult": {
     "processed": 3,
     "imported": 3,
     "failed": 0,
     "naverPublicPostsScanned": 680,
-    "importedOrSkipped": 563,
-    "remaining": 117
+    "importedOrSkipped": 566,
+    "remaining": 114
   }
 }
